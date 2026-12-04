@@ -1,0 +1,25 @@
+{
+  "name": "cfsm-theme-modern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PRISM — Modern Swiss Observatory Theme for CF-Server-Monitor (Vue 3 + Vite, OKLCH, Container Queries, View Transitions, Zero D1 Waste)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/postbuild.js",
+    "build:github-page": "vite build && node scripts/postbuild.js",
+    "preview": "vite preview",
+    "verify": "node scripts/verify-compliance.js"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,79 @@
+name: Build and Deploy to dist Branch
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cfsm-modern-dist-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Build static theme artifacts
+        env:
+          API_BASE: ${{ secrets.API_BASE }}
+          TITLE: ${{ secrets.TITLE }}
+          BACKGROUND_IMAGE: ${{ secrets.BACKGROUND_IMAGE }}
+          CSP_API: ${{ secrets.CSP_API }}
+          CSP_STATIC: ${{ secrets.CSP_STATIC }}
+        run: npm run build:github-page
+
+      - name: Append build artifacts to dist branch without force push
+        run: |
+          set -euo pipefail
+
+          # Preserve triggering source commit message (or current HEAD message on workflow_dispatch)
+          SOURCE_COMMIT_MSG="$(git log -1 --pretty=%B)"
+
+          rm -rf /tmp/modern-dist-out /tmp/modern-dist-worktree
+          cp -r dist /tmp/modern-dist-out
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin dist >/dev/null 2>&1; then
+            git fetch origin dist:refs/remotes/origin/dist
+            git worktree add -b dist /tmp/modern-dist-worktree refs/remotes/origin/dist
+          else
+            git worktree add --detach /tmp/modern-dist-worktree
+            git -C /tmp/modern-dist-worktree switch --orphan dist
+          fi
+
+          cd /tmp/modern-dist-worktree
+          git rm -rf --ignore-unmatch .
+          cp -r /tmp/modern-dist-out/. .
+
+          # Track strictly index.html and assets/
+          git add index.html assets
+
+          if git diff --cached --quiet; then
+            git commit --allow-empty -m "$SOURCE_COMMIT_MSG"
+          else
+            git commit -m "$SOURCE_COMMIT_MSG"
+          fi
+
+          # Linear append push — never force push
+          git push origin HEAD:refs/heads/dist

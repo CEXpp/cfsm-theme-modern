@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c0e14"/>
+      <stop offset="100%" stop-color="#141926"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Header Chrome -->
+  <rect x="48" y="36" width="1104" height="58" rx="14" fill="#171c28" stroke="#283146"/>
+  <rect x="68" y="51" width="28" height="28" rx="8" fill="url(#accentGrad)"/>
+  <path d="M82 56L75 71h14L82 56z" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="108" y="71" fill="#f1f4fa" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">PRISM // Modern Observatory</text>
+
+  <rect x="940" y="52" width="106" height="26" rx="13" fill="#122922" stroke="#10b981" stroke-opacity="0.45"/>
+  <circle cx="956" cy="65" r="4" fill="#10b981"/>
+  <text x="968" y="69" fill="#34d399" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Live Stream</text>
+
+  <rect x="1058" y="52" width="76" height="26" rx="7" fill="#1f2637" stroke="#323d56"/>
+  <text x="1077" y="69" fill="#d1d8e6" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Studio</text>
+
+  <!-- Summary Bento -->
+  <g transform="translate(48, 114)">
+    <rect width="264" height="86" rx="14" fill="#151a26" stroke="#262f43"/>
+    <text x="20" y="30" fill="#7c8aa5" font-family="Inter, sans-serif" font-size="13" font-weight="600">TOTAL NODES</text>
+    <text x="20" y="66" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="30" font-weight="700">24</text>
+
+    <rect x="280" width="264" height="86" rx="14" fill="#151a26" stroke="#262f43"/>
+    <text x="300" y="30" fill="#7c8aa5" font-family="Inter, sans-serif" font-size="13" font-weight="600">ONLINE ACTIVE</text>
+    <text x="300" y="66" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="30" font-weight="700">24 / 100%</text>
+
+    <rect x="560" width="264" height="86" rx="14" fill="#151a26" stroke="#262f43"/>
+    <text x="580" y="30" fill="#7c8aa5" font-family="Inter, sans-serif" font-size="13" font-weight="600">GLOBAL THROUGHPUT</text>
+    <text x="580" y="64" fill="#818cf8" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700">↓ 482.6 MB/s</text>
+
+    <rect x="840" width="264" height="86" rx="14" fill="#151a26" stroke="#262f43"/>
+    <text x="860" y="30" fill="#7c8aa5" font-family="Inter, sans-serif" font-size="13" font-weight="600">ZERO D1 WASTE</text>
+    <text x="860" y="64" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700">OKLCH + @container</text>
+  </g>
+
+  <!-- 3 Bento Server Cards -->
+  <g transform="translate(48, 224)">
+    <!-- Card 1 -->
+    <rect width="352" height="350" rx="16" fill="#151a26" stroke="#36415c"/>
+    <text x="24" y="40" fill="#f1f4fa" font-family="Inter, sans-serif" font-size="17" font-weight="700">Tokyo-Edge-01</text>
+    <text x="24" y="60" fill="#7c8aa5" font-family="Inter, sans-serif" font-size="12">APACCore · Debian 12 · 8C</text>
+    <rect x="272" y="24" width="58" height="24" rx="12" fill="#122922"/>
+    <text x="285" y="40" fill="#34d399" font-family="Inter, sans-serif" font-size="11" font-weight="600">● Online</text>
+
+    <rect x="24" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+    <text x="34" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">CPU</text>
+    <text x="34" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">18.4%</text>
+    <rect x="34" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+    <rect x="34" y="132" width="18" height="4" rx="2" fill="#6366f1"/>
+
+    <rect x="128" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+    <text x="138" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">RAM</text>
+    <text x="138" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">42.1%</text>
+    <rect x="138" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+    <rect x="138" y="132" width="34" height="4" rx="2" fill="#6366f1"/>
+
+    <rect x="232" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+    <text x="242" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">SSD</text>
+    <text x="242" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">31%</text>
+    <rect x="242" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+    <rect x="242" y="132" width="24" height="4" rx="2" fill="#6366f1"/>
+
+    <rect x="24" y="158" width="304" height="36" rx="8" fill="#1c2232" stroke="#283146"/>
+    <text x="36" y="181" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="13">↓ 84.2 MB/s</text>
+    <text x="218" y="181" fill="#818cf8" font-family="JetBrains Mono, monospace" font-size="13">↑ 39.5 MB/s</text>
+
+    <rect x="24" y="208" width="304" height="72" rx="8" fill="#1c2232" stroke="#283146"/>
+    <polyline points="32,262 76,254 120,258 164,244 208,249 252,240 296,245 320,238" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <polyline points="32,268 76,265 120,266 164,261 208,263 252,259 296,260 320,257" fill="none" stroke="#34d399" stroke-width="2"/>
+
+    <text x="24" y="322" fill="#8b98b1" font-family="JetBrains Mono, monospace" font-size="12">$12/mo · 184d left</text>
+    <text x="272" y="322" fill="#8b98b1" font-family="JetBrains Mono, monospace" font-size="12">142d 8h</text>
+
+    <!-- Card 2 -->
+    <g transform="translate(376, 0)">
+      <rect width="352" height="350" rx="16" fill="#151a26" stroke="#262f43"/>
+      <text x="24" y="40" fill="#f1f4fa" font-family="Inter, sans-serif" font-size="17" font-weight="700">Frankfurt-GPU-A100</text>
+      <text x="24" y="60" fill="#7c8aa5" font-family="Inter, sans-serif" font-size="12">EU-Central · Ubuntu 24.04 · 32C</text>
+      <rect x="272" y="24" width="58" height="24" rx="12" fill="#122922"/>
+      <text x="285" y="40" fill="#34d399" font-family="Inter, sans-serif" font-size="11" font-weight="600">● Online</text>
+
+      <rect x="24" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="34" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">CPU</text>
+      <text x="34" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">64.8%</text>
+      <rect x="34" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+      <rect x="34" y="132" width="50" height="4" rx="2" fill="#6366f1"/>
+
+      <rect x="128" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="138" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">RAM</text>
+      <text x="138" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">76.2%</text>
+      <rect x="138" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+      <rect x="138" y="132" width="58" height="4" rx="2" fill="#f59e0b"/>
+
+      <rect x="232" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="242" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">NVMe</text>
+      <text x="242" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">54%</text>
+      <rect x="242" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+      <rect x="242" y="132" width="42" height="4" rx="2" fill="#6366f1"/>
+
+      <rect x="24" y="158" width="304" height="36" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="36" y="181" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="13">↓ 215.4 MB/s</text>
+      <text x="214" y="181" fill="#818cf8" font-family="JetBrains Mono, monospace" font-size="13">↑ 198.0 MB/s</text>
+
+      <rect x="24" y="208" width="304" height="72" rx="8" fill="#1c2232" stroke="#283146"/>
+      <polyline points="32,258 76,246 120,252 164,230 208,238 252,226 296,232 320,224" fill="none" stroke="#a855f7" stroke-width="2"/>
+      <polyline points="32,266 76,262 120,264 164,255 208,258 252,251 296,254 320,249" fill="none" stroke="#fb923c" stroke-width="2"/>
+
+      <text x="24" y="322" fill="#8b98b1" font-family="JetBrains Mono, monospace" font-size="12">GPU ×2 · #ai-cluster</text>
+      <text x="272" y="322" fill="#8b98b1" font-family="JetBrains Mono, monospace" font-size="12">89d 19h</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(752, 0)">
+      <rect width="352" height="350" rx="16" fill="#151a26" stroke="#262f43"/>
+      <text x="24" y="40" fill="#f1f4fa" font-family="Inter, sans-serif" font-size="17" font-weight="700">HongKong-CN2-BGP</text>
+      <text x="24" y="60" fill="#7c8aa5" font-family="Inter, sans-serif" font-size="12">HK-Direct · Alpine 3.20 · 4C</text>
+      <rect x="272" y="24" width="58" height="24" rx="12" fill="#122922"/>
+      <text x="285" y="40" fill="#34d399" font-family="Inter, sans-serif" font-size="11" font-weight="600">● Online</text>
+
+      <rect x="24" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="34" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">CPU</text>
+      <text x="34" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">9.2%</text>
+      <rect x="34" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+      <rect x="34" y="132" width="10" height="4" rx="2" fill="#6366f1"/>
+
+      <rect x="128" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="138" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">RAM</text>
+      <text x="138" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">27.5%</text>
+      <rect x="138" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+      <rect x="138" y="132" width="22" height="4" rx="2" fill="#6366f1"/>
+
+      <rect x="232" y="82" width="96" height="62" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="242" y="102" fill="#8b98b1" font-family="Inter, sans-serif" font-size="11">SSD</text>
+      <text x="242" y="124" fill="#f1f4fa" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">19%</text>
+      <rect x="242" y="132" width="76" height="4" rx="2" fill="#2b354d"/>
+      <rect x="242" y="132" width="15" height="4" rx="2" fill="#6366f1"/>
+
+      <rect x="24" y="158" width="304" height="36" rx="8" fill="#1c2232" stroke="#283146"/>
+      <text x="36" y="181" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="13">↓ 183.0 MB/s</text>
+      <text x="218" y="181" fill="#818cf8" font-family="JetBrains Mono, monospace" font-size="13">↑ 94.1 MB/s</text>
+
+      <rect x="24" y="208" width="304" height="72" rx="8" fill="#1c2232" stroke="#283146"/>
+      <polyline points="32,265 76,263 120,264 164,262 208,263 252,261 296,262 320,260" fill="none" stroke="#38bdf8" stroke-width="2"/>
+      <polyline points="32,270 76,269 120,268 164,269 208,268 252,267 296,268 320,267" fill="none" stroke="#34d399" stroke-width="2"/>
+
+      <text x="24" y="322" fill="#8b98b1" font-family="JetBrains Mono, monospace" font-size="12">CT 11ms · CU 18ms · CM 9ms</text>
+      <text x="272" y="322" fill="#8b98b1" font-family="JetBrains Mono, monospace" font-size="12">312d 4h</text>
+    </g>
+  </g>
+</svg>
